@@ -1,0 +1,17 @@
+<div class="product-card">
+    <!-- Interpolation -->
+    <h2>{{ productName }}</h2>
+    <p>Price: ${{ productPrice }}</p>
+
+    <!--Property BInding -->
+    <button (click)="addToCart()" [disabled]="addedToCart">
+        {{ addedToCart ? 'Added to Cart' : 'Add to Cart' }}
+    </button>
+
+    <p>Diplaying the count of likes</p>
+    <h3>{{likes}}</h3>
+
+    <button (click)="likeProduct()">
+        👍
+    </button>
+</div>
